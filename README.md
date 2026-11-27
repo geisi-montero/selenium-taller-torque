@@ -44,7 +44,7 @@ Se abre sola desde `app/index.html`. Credenciales: usuario `admin`, contraseña 
 
 ## Historias de usuario
 
-Están en el tablero de Jira/Azure DevOps (enlace en la entrega).
+Están en el tablero de Jira (enlace en la entrega).
 
 | Historia | Pruebas |
 |---|---|
